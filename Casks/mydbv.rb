@@ -2,7 +2,7 @@
 # 첫 Release를 게시하기 전의 sha256은 자리 표시용이다
 cask "mydbv" do
   version "0.5.0"
-  sha256 "0000000000000000000000000000000000000000000000000000000000000000"
+  sha256 "fda3f4eb2419ddf2331ed038c9c400e87f8d5cdece18b5c13abe346f08088d73"
 
   url "https://github.com/my-dbv/homebrew-mydbv/releases/download/app-v#{version}/MyDbv.dmg"
   name "MyDbv"

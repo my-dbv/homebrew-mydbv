@@ -1,8 +1,8 @@
 # version·sha256은 Release를 게시하면 .github/workflows/update-casks.yml이 고친다.
 # 첫 Release를 게시하기 전의 sha256은 자리 표시용이다
 cask "mydbv" do
-  version "0.5.0"
-  sha256 "fda3f4eb2419ddf2331ed038c9c400e87f8d5cdece18b5c13abe346f08088d73"
+  version "0.5.2"
+  sha256 "64430311cdcc1f04c367cb7b26680e39e4058f3b2593e59ffab80f1ae610d13d"
 
   url "https://github.com/my-dbv/homebrew-mydbv/releases/download/app-v#{version}/MyDbv.dmg"
   name "MyDbv"
